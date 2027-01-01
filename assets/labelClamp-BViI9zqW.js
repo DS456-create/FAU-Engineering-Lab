@@ -1,0 +1,1 @@
+function e(e,t,n,r=4){let i=t/2;return!(t>0)||t+r*2>n||e+i<=0||e-i>=n?e:Math.min(n-r-i,Math.max(r+i,e))}export{e as t};

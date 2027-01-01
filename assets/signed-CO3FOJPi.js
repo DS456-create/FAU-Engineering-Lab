@@ -1,0 +1,1 @@
+function e(e,t=2,n=1e-9){if(!Number.isFinite(e))return e>0?`+∞`:e<0?`−∞`:`—`;let r=Math.abs(e),i=e>0?`+`:`−`;return r<n?0 .toFixed(t):r<.5*10**-t?`${i}<${(10**-t).toFixed(t)}`:`${i}${r.toFixed(t)}`}export{e as t};

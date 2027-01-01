@@ -1,0 +1,1 @@
+var e=e=>e*Math.PI/180,t=e=>e*180/Math.PI,n=e=>e>0?-10*Math.log10(e):1/0,r=e=>10**(-e/10),i=10/Math.LN10,a=e=>e/1e3;export{a,r as i,e as n,t as o,n as r,i as t};
