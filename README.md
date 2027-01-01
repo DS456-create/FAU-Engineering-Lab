@@ -1,4 +1,4 @@
-# FOCI｜FAU Engineering Lab
+# FAU Engineering Lab
 
 **CPO 共封裝光學 × FAU 光纖陣列 × 光學耦合 × 精密封裝製程**
 
